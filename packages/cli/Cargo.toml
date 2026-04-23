@@ -79,7 +79,7 @@ dunce = { workspace = true }
 dirs = { workspace = true }
 reqwest = { workspace = true, features = ["rustls-tls", "trust-dns", "json"] }
 tower = { workspace = true }
-git2 = "0.20.2"
+git2 = "0.20.4"
 
 # path lookup
 which = { version = "8.0.0" }
@@ -100,7 +100,7 @@ env_logger = { workspace = true }
 const-serialize = { workspace = true, features = ["serde"] }
 const-serialize-07 = { workspace = true, features = ["serde"] }
 
-tracing-subscriber = { version = "0.3.19", features = [
+tracing-subscriber = { version = "0.3.23", features = [
     "std",
     "env-filter",
     "json",
@@ -144,7 +144,7 @@ tauri-macos-sign = { workspace = true }
 tauri-bundler = { workspace = true }
 include_dir = "0.7.4"
 flate2 = "1.1.2"
-tar = "0.4.44"
+tar = "0.4.45"
 local-ip-address = "0.6.5"
 dircpy = "0.3.19"
 plist = "1.7.4"
